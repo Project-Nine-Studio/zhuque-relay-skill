@@ -12,6 +12,7 @@
 
 退出码：0 成功；1 请求出错，错误对象打印到标准错误；2 任务以 failed 结束。
 常规失败服务端已自动退款；error_code 为 abandoned（已送检后超过 24 小时未取回）的弃单不退款。
+取回时限与 apps/matrix/src/lib/content.ts 的 RETRIEVE_WINDOW_HOURS 对齐，矩阵测试会检查本文件。
 """
 import argparse
 import base64

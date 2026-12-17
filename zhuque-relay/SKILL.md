@@ -91,6 +91,7 @@ description: 用腾讯朱雀检测模型检测文本、文章、论文或图片�
 
 ## 出错时
 
+<!-- 查询/取回时限与 apps/matrix/src/lib/content.ts 的 QUERY_WINDOW_MINUTES / RETRIEVE_WINDOW_HOURS 对齐，矩阵测试会检查本文件。 -->
 | 现象 | 含义 | 怎么做 |
 | --- | --- | --- |
 | 脚本提示 `missing_api_key` / HTTP 401 | 没有密钥或密钥无效 | 回到「先确认密钥」 |
