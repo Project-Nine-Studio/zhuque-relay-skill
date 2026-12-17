@@ -27,7 +27,7 @@ import uuid
 
 API_BASE = os.environ.get("ZHUQUE_API_BASE", "https://matrix.wordflower.cn/v1").rstrip("/")
 SITE_URL = "https://matrix.wordflower.cn"
-MAX_TEXT_CHARS = 500000
+MAX_TEXT_CHARS = 1000000
 MAX_IMAGE_BYTES = 10 * 1024 * 1024
 POLL_SECONDS = 1.0
 REQUEST_TIMEOUT = 90
